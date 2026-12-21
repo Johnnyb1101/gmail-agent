@@ -1,7 +1,27 @@
 # Secrets — NEVER commit these
-credentials.json
-token.json
 .env
+.env.*
+!.env.example
+.env-*
+.env_*
+.env~
+.envrc
+*.env
+*credentials*.json*
+*token*.json*
+client_secret*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local data and bundles may contain mail, configuration or secrets
+*.db
+*.sqlite*
+*.zip
+*.tar
+*.gz
+*.7z
 
 # Python
 venv/
